@@ -1,8 +1,3 @@
 # Welcome! 🦕
 
-Ex-Cisco software engineer developing [Webex](https://web.webex.com/),
-focusing on React and Typescript for dynamic web apps.
-
-Technical interests for 2025 include experimenting with
-[esbuild](https://esbuild.github.io/), contributing to external
-projects, and dabbling with [Lit](https://lit.dev/) Web Components.
+Ex-Cisco software engineer where I was developing [Webex](https://web.webex.com/). Currently focusing on React and Typescript for dynamic web apps along with rapid prototyping of small business static pages and scheduling tools.
